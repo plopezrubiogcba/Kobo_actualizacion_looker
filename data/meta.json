@@ -1,10 +1,10 @@
 {
-  "fecha": "20261127_0201",
+  "fecha": "20261130_0509",
   "fuente": "Kobo API full pull -> parquet canonico (Neon deprecado)",
   "forms": [
     {
       "uid": "aH2SygyBTRCkqCgBtu4m3R",
-      "n": 45949
+      "n": 45979
     },
     {
       "uid": "aPou2eJThDtn45mdmfrbaA",
@@ -12,31 +12,31 @@
     },
     {
       "uid": "aBVmBrbhxVuujtx2254vGT",
-      "n": 4595
+      "n": 4600
     }
   ],
-  "raw_total": 65374,
+  "raw_total": 65409,
   "descartados_sin_geo": 0,
   "duplicados_uuid": 217,
-  "final_total": 65157,
-  "uuid_unicos": 65157,
+  "final_total": 65192,
+  "uuid_unicos": 65192,
   "min_submission": "2025-04-16T10:26:41",
-  "max_submission": "2026-11-27T04:59:43",
+  "max_submission": "2026-11-27T06:01:47",
   "zonas": {
-    "C2": 24505,
+    "C2": 24509,
     "C14": 9263,
-    "Frontera Norte": 7417,
+    "Frontera Norte": 7442,
     "C13": 5450,
     "C1A": 3627,
-    "Frontera Este": 3023,
+    "Frontera Este": 3024,
     "C6 Centro": 2765,
     "Frontera Sur": 2332,
     "C12": 2210,
     "C15 Centro": 1993,
     "C3 Centro": 1670,
-    "C5 Centro": 774,
+    "C5 Centro": 779,
     "Otro": 128
   },
   "archivo": "data/kobo_flash.parquet",
-  "sha256": "6e87794a986cf179574e8073a38dafb3cc9959de5b93d97d4a6375c1a4a3d84b"
+  "sha256": "e12c6f7943da90c0c633d7f0778073281001ea174f4dc2b66143d299a1ab340c"
 }
