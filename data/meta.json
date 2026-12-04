@@ -1,10 +1,10 @@
 {
-  "fecha": "20261203_0828",
+  "fecha": "20261204_0452",
   "fuente": "Kobo API full pull -> parquet canonico (Neon deprecado)",
   "forms": [
     {
       "uid": "aH2SygyBTRCkqCgBtu4m3R",
-      "n": 46507
+      "n": 46625
     },
     {
       "uid": "aPou2eJThDtn45mdmfrbaA",
@@ -15,19 +15,19 @@
       "n": 4899
     }
   ],
-  "raw_total": 66801,
+  "raw_total": 66919,
   "descartados_sin_geo": 0,
   "duplicados_uuid": 217,
-  "final_total": 66584,
-  "uuid_unicos": 66584,
+  "final_total": 66702,
+  "uuid_unicos": 66702,
   "min_submission": "2025-04-16T10:26:41",
-  "max_submission": "2026-12-03T07:40:12",
+  "max_submission": "2026-12-04T06:45:03",
   "zonas": {
-    "C2": 24611,
+    "C2": 24667,
     "C14": 9358,
-    "Frontera Norte": 7578,
+    "Frontera Norte": 7639,
     "C13": 5561,
-    "C1A": 3745,
+    "C1A": 3746,
     "Frontera Este": 3190,
     "C6 Centro": 2844,
     "Frontera Sur": 2499,
@@ -38,5 +38,5 @@
     "Otro": 131
   },
   "archivo": "data/kobo_flash.parquet",
-  "sha256": "c6ad18dbc10d46873804be2b3b85bd61259f14f9a641fc22fa6d88cdd969d429"
+  "sha256": "1d502e69e166f9d2c18d3394f38fbb557218bec1dd692e6d8f5be5f3f18d2da4"
 }
