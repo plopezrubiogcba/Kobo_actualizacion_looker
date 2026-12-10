@@ -1,42 +1,42 @@
 {
-  "fecha": "20261209_0240",
+  "fecha": "20261210_0632",
   "fuente": "Kobo API full pull -> parquet canonico (Neon deprecado)",
   "forms": [
     {
       "uid": "aH2SygyBTRCkqCgBtu4m3R",
-      "n": 46625
+      "n": 46972
     },
     {
       "uid": "aPou2eJThDtn45mdmfrbaA",
-      "n": 15396
+      "n": 15665
     },
     {
       "uid": "aBVmBrbhxVuujtx2254vGT",
-      "n": 4899
+      "n": 5048
     }
   ],
-  "raw_total": 66920,
+  "raw_total": 67685,
   "descartados_sin_geo": 0,
   "duplicados_uuid": 217,
-  "final_total": 66703,
-  "uuid_unicos": 66703,
+  "final_total": 67468,
+  "uuid_unicos": 67468,
   "min_submission": "2025-04-16T10:26:41",
-  "max_submission": "2026-12-05T18:27:53",
+  "max_submission": "2026-12-10T09:21:43",
   "zonas": {
-    "C2": 24667,
-    "C14": 9358,
-    "Frontera Norte": 7639,
-    "C13": 5561,
-    "C1A": 3746,
-    "Frontera Este": 3190,
-    "C6 Centro": 2844,
-    "Frontera Sur": 2499,
-    "C12": 2274,
-    "C15 Centro": 2192,
-    "C3 Centro": 1773,
-    "C5 Centro": 829,
-    "Otro": 131
+    "C2": 24747,
+    "C14": 9426,
+    "Frontera Norte": 7748,
+    "C13": 5621,
+    "C1A": 3791,
+    "Frontera Este": 3293,
+    "C6 Centro": 2879,
+    "Frontera Sur": 2569,
+    "C12": 2314,
+    "C15 Centro": 2253,
+    "C3 Centro": 1839,
+    "C5 Centro": 856,
+    "Otro": 132
   },
   "archivo": "data/kobo_flash.parquet",
-  "sha256": "e43ae42572de2f824159187b66ebbecfe442c8b1b3b124c4141e11587c7d45bb"
+  "sha256": "80360dbe01e9d4f4105812bf7c7d3a0b80b7d95c96b7dedf678bea572003989b"
 }
